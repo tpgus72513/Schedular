@@ -1,0 +1,64 @@
+@import url("https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap");
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #FFF8EC;
+  --bg-soft: #F4EEE0;
+  --accent: #FF7A6B;
+  --accent-soft: #FFB89A;
+  --ink: #3D2B1F;
+}
+
+html, body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: "Gowun Dodum", serif;
+}
+
+/* 채팅 말풍선 꼬리 */
+.bubble-pet::before {
+  content: "";
+  position: absolute;
+  left: -8px;
+  top: 16px;
+  width: 0;
+  height: 0;
+  border-top: 8px solid transparent;
+  border-bottom: 8px solid transparent;
+  border-right: 12px solid #FFE9B0;
+}
+
+.bubble-user::after {
+  content: "";
+  position: absolute;
+  right: -8px;
+  top: 16px;
+  width: 0;
+  height: 0;
+  border-top: 8px solid transparent;
+  border-bottom: 8px solid transparent;
+  border-left: 12px solid #FF7A6B;
+}
+
+/* 스크롤바 부드럽게 */
+.scrollbar-soft::-webkit-scrollbar {
+  width: 6px;
+}
+.scrollbar-soft::-webkit-scrollbar-thumb {
+  background: #FFB89A;
+  border-radius: 3px;
+}
+
+/* 펫 캐릭터 그림자 */
+.pet-shadow {
+  filter: drop-shadow(0 8px 16px rgba(255, 122, 107, 0.25));
+}
